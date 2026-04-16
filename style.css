@@ -1,0 +1,55 @@
+body {
+    font-family: "Times New Roman", serif;
+}
+
+.navbar {
+    background: #1eac5e;
+}
+
+.navbar a {
+    color: white !important;
+    font-weight: bold;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: "Georgia", serif;
+    letter-spacing: 1px;
+}
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('child studying.jpeg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.section {
+    padding: 60px 20px;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.footer {
+    background: #229b59;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+.btn-custom {
+    background: #309d61;
+    color: white;
+}
